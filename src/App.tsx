@@ -14,6 +14,7 @@ function App() {
       <p className="meta">
         Stack: Vite + React + TypeScript · Deployed via GitHub Actions to GitHub Pages
       </p>
+      <p className="meta" data-marker="redeploy-proof-e355ec4">Build marker: redeploy-proof-e355ec4</p>
       <a className="cta" href={REPO_URL} target="_blank" rel="noreferrer">
         View the repository →
       </a>
