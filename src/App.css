@@ -1,0 +1,45 @@
+.app {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 12vh 1.5rem 4rem;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--accent);
+  border-radius: 999px;
+  font-size: 13px;
+  font-family: var(--mono);
+  letter-spacing: 0.02em;
+}
+
+.lede {
+  margin: 1.25rem 0;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.meta {
+  color: var(--text);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: var(--shadow);
+}
+
+.cta:hover {
+  opacity: 0.92;
+}
